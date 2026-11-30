@@ -1,0 +1,57 @@
+[
+    {
+        "department": "HR",
+        "topic": "Work From Home",
+        "text": "Employees are allowed to work from home for 2 days per week."
+    },
+    {
+        "department": "HR",
+        "topic": "Office Attendance",
+        "text": "Employees must work from the office for 3 days per week."
+    },
+    {
+        "department": "HR",
+        "topic": "Leave Policy",
+        "text": "Employees receive 20 paid leaves per year."
+    },
+    {
+        "department": "HR",
+        "topic": "Sick Leave",
+        "text": "Employees can take 10 sick leaves per year."
+    },
+    {
+        "department": "HR",
+        "topic": "Working Hours",
+        "text": "Employees must work 8 hours per day."
+    },
+    {
+        "department": "IT",
+        "topic": "Laptop Policy",
+        "text": "Every employee receives a company laptop."
+    },
+    {
+        "department": "IT",
+        "topic": "Internet Access",
+        "text": "Employees must connect to the company VPN when working remotely."
+    },
+    {
+        "department": "IT",
+        "topic": "Password Policy",
+        "text": "Employees must change their passwords every 90 days."
+    },
+    {
+        "department": "Finance",
+        "topic": "Salary",
+        "text": "Employees receive their salary on the last working day of each month."
+    },
+    {
+        "department": "Finance",
+        "topic": "Reimbursement",
+        "text": "Employees can claim travel expenses with valid bills."
+    },
+    {
+        "department": "Finance",
+        "topic": "Bonus",
+        "text": "Eligible employees receive an annual performance bonus."
+    }
+]
