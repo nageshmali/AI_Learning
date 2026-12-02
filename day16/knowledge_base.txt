@@ -1,0 +1,8 @@
+
+DOC1: Employees can work from home for 2 days per week.
+
+DOC2: Employees must get approval from their manager before working from home.
+
+DOC3: Employees receive 20 days of annual leave per year.
+
+DOC4: Employees receive health insurance benefits from the company.
