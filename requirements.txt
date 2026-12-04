@@ -1,3 +1,6 @@
 pydantic
 python-dotenv
 groq
+typing
+langchain_groq
+langgraph
